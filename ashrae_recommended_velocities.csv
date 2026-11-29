@@ -1,0 +1,5 @@
+application,main_duct_fpm,branch_duct_fpm,typical_friction_in_wg_100ft
+Residential Supply,700-900,500-600,0.08
+Residential Return,600-700,400-500,0.05-0.08
+Commercial Office Supply,1200-1500,800-1000,0.08-0.10
+Industrial Exhaust,1800-2500,1200-1600,0.10-0.15
