@@ -1,5 +1,8 @@
 # ASHRAE HVAC Duct Sizing Reference Formulas & Velocity Tables
 
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/ductcfm-com "Verified by NoLoginTools.org")
+
+
 Open engineering reference for **Equal Friction round duct sizing**, **Huebscher rectangular-to-round equivalent diameter**, and **CFM-to-FPM air velocity** checks.
 
 For visual duct sizing tables, static pressure sliders, and mini-split load sizing, use **[DuctCFM](https://ductcfm.com/)**.
